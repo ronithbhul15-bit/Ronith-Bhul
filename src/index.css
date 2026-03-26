@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-main: #fafafa;
+  --bg-sidebar: #09090b; /* Zinc-950 */
+  --sidebar-text: #a1a1aa; /* Zinc-400 */
+  --sidebar-active: #ffffff;
+  --sidebar-hover: #18181b; /* Zinc-900 */
+  --accent: #2563eb;
+  --border-subtle: #e4e4e7; /* Zinc-200 */
+  --text-primary: #09090b; /* Zinc-950 */
+  --text-secondary: #71717a; /* Zinc-500 */
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar for Aura style */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}

@@ -1,0 +1,5 @@
+{
+  "name": "LibriFlow - Library Management System",
+  "description": "A comprehensive system for managing books, members, and borrowing workflows with real-time tracking and analytics.",
+  "requestFramePermissions": []
+}
